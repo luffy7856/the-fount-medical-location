@@ -1,3 +1,4 @@
+import WebAnalytics from '@/components/WebAnalytics';
 import type { Metadata } from "next";
 import Script from "next/script";
 import "leaflet/dist/leaflet.css";
@@ -68,7 +69,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           })(window, document, "clarity", "script", "yhfxpuy3dj");`}
         </Script>
         <Script src="/location/fount-language.js?v=20261004f" data-common="true" strategy="afterInteractive" />
-      </body>
+      <WebAnalytics /></body>
     </html>
   );
 }
